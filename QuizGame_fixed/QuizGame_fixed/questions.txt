@@ -1,0 +1,32 @@
+
+Sound travels faster than light.|false
+Sharks are mammals.|false
+The sun rises in the east.|True
+ 2 + 2 equals 5.|False
+Manila is the capital of Philippines.|True
+A dog has six legs.|False
+Elephants are the largest land animals.|True
+The earth is flat.|False
+Fish can breathe air.|False
+Cats have 9 lives.|False
+Paris is in Italy.|False
+Humans need oxygen to live.|True
+Gold is a metal.|True
+Lightning comes before thunder.|True
+There are 7 days in a week.|True
+Bananas grow on trees.|False
+The moon is a star.|False
+Sugar is sweet.|True
+Whales are fish.|True
+China is in Europe.|False
+Water is liquid at room temperature.|True
+Bats are blind.|False
+A triangle has 4 sides.|False
+Penguins can fly.|False
+Glass is breakable.|True
+1 hour has 60 minutes.|True
+Spiders have 8 legs.|True
+Antarctica is a desert.|True
+Wood sinks in water.|False
+Fire is hot.|True
+        
